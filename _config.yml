@@ -31,18 +31,16 @@ bing_site_verification: "0081F9215265B8A63E46065BC9F094FA"
 google_site_verification: "kRIQtgrJdRIqXieQD4fef0H2A-ejkIayF78XcMBjUbI"
 
 include:
-  - .htaccess
   - robots.txt
   - humans.txt
-  - .well_known
+  - .well-known
   - _pages
-  - _redirects
   - sitemap.json
-  - sitemap.xml
 
 exclude:
   - .sass-cache/
   - .jekyll-cache/
+  - .venv/
   - gemfiles/
   - Gemfile
   - Gemfile.lock
@@ -52,6 +50,13 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  - src/
+  - FOOTER.md
+  - README.md
+  - CONTRIBUTING.md
+  - CODE_OF_CONDUCT.md
+  - ISSUE_TEMPLATE.md
+  - LICENSE
 
 source:
 root: /
@@ -100,7 +105,7 @@ kramdown:
 author:
   name: Jay Cuthrell
   bio: "Corporate Free Safety"
-  avatar: "/images/apple-touch-icon-180x180.png" 
+  avatar: "/images/jaycuthrell.jpg"
   location: "USA"
   links:
     - label: "Mastodon"
@@ -131,30 +136,6 @@ social:
     - https://www.linkedin.com/in/JayCuthrell
     - https://github.com/JayCuthrell
     - https://keybase.io/JayCuthrell
-
-pagination:
-  enabled: true
-  debug: false
-  per_page: 12
-  permalink: '/page/:num/'
-  title: ':title'
-  limit: 0
-  sort_field: 'date'
-  sort_reverse: true
-autopages:
-  enabled: true
-  categories:
-    enabled: false
-  collections:
-    enabled: false
-  tags:
-    layouts: 
-      - 'tag.html'
-    title: 'Jay Cuthrell'
-    permalink: '/tag/:tag'
-    slugify:
-      mode: raw
-      cased: true
 
 defaults:
   - scope:

@@ -5,7 +5,7 @@ related: true
 title: "Subscribe to my weekly newsletter"
 
 ---
-<form method="post" action="http://lists.fudge.org/subscription/form" class="listmonk-form">
+<form method="post" action="https://lists.fudge.org/subscription/form" class="listmonk-form">
   <div>
     <h3>Subscribe</h3>
     <input type="hidden" name="nonce" />

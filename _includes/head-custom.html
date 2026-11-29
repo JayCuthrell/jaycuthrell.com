@@ -2,18 +2,13 @@
 
 <link rel="webmention" href="https://webmention.io/jaycuthrell.com/webmention" />
 
-<!-- insert favicons. use http://realfavicongenerator.net/ -->
-
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+{% unless page.image %}
 <meta property="og:image" content="https://jaycuthrell.com/images/jaycuthrell-oembed.jpg">
-<meta property="og:description" content="Learn more about Jay Cuthrell">
-<meta property="og:title" content="Jay Cuthrell">
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:site" content="@jaycuthrell" />
-<meta name="twitter:creator" content="@jaycuthrell" />
-<meta name="twitter:title" content="JayCuthrell.com" />
-<meta name="twitter:description" content="JayCuthrell.com is the personal website of Jay Cuthrell" />
 <meta name="twitter:image" content="https://jaycuthrell.com/images/jaycuthrell-oembed.jpg" />
 <meta name="twitter:image:alt" content="QR Code for https://jaycuthrell.com" />
+{% endunless %}
 
 <!-- end custom head snippets -->
 
@@ -69,15 +64,5 @@
       margin-top: 0.4em !important;
       padding-left: 1rem !important;
     }
-  }
-</style>
-
-<!-- Custom CSS: Globally hide the Previous/Next pagination navigation -->
-<style>
-  /* Target the page-pagination navigation container and remove it from view */
-  .layout--page .page-pagination,
-  .layout--post .page-pagination,
-  .page-pagination {
-    display: none !important; /* Forces the browser to completely hide the element and free up the space */
   }
 </style>

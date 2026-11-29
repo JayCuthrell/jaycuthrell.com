@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jaycuthrell.com/sitemap.xml
-Sitemap: https://jaycuthrell.com/sitemap.json

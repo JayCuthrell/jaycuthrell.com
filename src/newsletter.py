@@ -1,8 +1,8 @@
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import datetime
 import time
 import feedparser
-import pytz
 
 # ==============================================================================
 # Configuration & Adjustable Parameters
@@ -52,7 +52,7 @@ MAX_POSTS = None
 
 def update_footer() -> str:
     """Reads FOOTER.md and injects the current timestamp in Eastern Time."""
-    timestamp = datetime.datetime.now(pytz.timezone(TIMEZONE)).strftime("%c")
+    timestamp = datetime.datetime.now(ZoneInfo(TIMEZONE)).strftime("%c")
     footer_template = FOOTER_PATH.read_text(encoding="utf-8")
     return footer_template.format(timestamp=timestamp)
 
@@ -117,8 +117,10 @@ def format_post_line(item) -> str:
     return f" - {emoji} [{safe_title}]({link}) {published}"
 
 
-def build_newsletter_markdown(existing_content: str, posts: list[str]) -> str:
-    """Replaces everything from SECTION_ANCHOR onward with the fresh post list and footer."""
+def build_newsletter_markdown(existing_content: str, posts: list[str]) -> str | None:
+    """Replaces everything from SECTION_ANCHOR onward with the fresh post list and footer.
+    Returns None if the generated post list is identical to the existing file content.
+    """
     anchor_index = existing_content.find(SECTION_ANCHOR)
 
     # Fail loudly instead of slicing at -1 if the anchor heading is missing
@@ -142,6 +144,9 @@ def build_newsletter_markdown(existing_content: str, posts: list[str]) -> str:
         "{% endraw %}\n\n"
     )
 
+    if existing_content.startswith(static_header + dynamic_section):
+        return None
+
     return static_header + dynamic_section + update_footer()
 
 
@@ -155,5 +160,8 @@ if __name__ == "__main__":
     formatted_posts = [format_post_line(item) for item in combined_feed]
 
     updated_newsletter = build_newsletter_markdown(newsletter_content, formatted_posts)
-    NEWSLETTER_PATH.write_text(updated_newsletter, encoding="utf-8")
-    print(f"Successfully updated {NEWSLETTER_PATH} with {len(formatted_posts)} entries.")
+    if updated_newsletter is None:
+        print(f"No feed changes detected for {NEWSLETTER_PATH}; skipping write.")
+    else:
+        NEWSLETTER_PATH.write_text(updated_newsletter, encoding="utf-8")
+        print(f"Successfully updated {NEWSLETTER_PATH} with {len(formatted_posts)} entries.")

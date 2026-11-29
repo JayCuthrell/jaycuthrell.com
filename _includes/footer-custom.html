@@ -3,17 +3,3 @@
 <span><a title="Disclosure – yes, the boring page" href="/disclosure/">#include &lt;disclaimer.h&gt;</a></span>
 
 <!-- end custom footer snippets -->
-
-<!-- Table of Contents Relocation Script -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    // Locate the sidebar column and the generated TOC list
-    var sidebar = document.querySelector('.page-sidebar');
-    var toc = document.getElementById('markdown-toc') || document.getElementById('entry-table-of-contents');
-    
-    // If both exist, appendChild moves the TOC directly below the author profile block
-    if (sidebar && toc) {
-      sidebar.appendChild(toc);
-    }
-  });
-</script>
