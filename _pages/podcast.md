@@ -7,6 +7,31 @@ author_profile: true
 
 ## Recent Episodes
 
+{% raw %}
+### WTF 35: Frontier Proofs, Agent Benchmarks, and Silicon Reallocation
+
+<audio controls style="width: 100%; margin-bottom: 15px;">
+  <source src="https://fudge.org/assets/audio/CplhHOL7G_4.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; height: auto; margin-bottom: 15px;">
+  <iframe src="https://www.youtube.com/embed/CplhHOL7G_4" frameborder="0" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+</div>
+
+Episode Chapters & Referenced Links:
+
+00:00 - Frontier Proofs and the Enterprise Agent Reality Check
+🔗 https://fudge.org/archive/wtf-035/#frontier-proofs-and-the-enterprise-agent-reality-check
+
+05:05 - Field Report: Memory Bottlenecks and Compute Reallocation
+🔗 https://fudge.org/archive/wtf-035/#field-report-memory-bottlenecks-and-compute-reallocation
+
+09:58 - M&amp;A Funding, and Capital Flows
+🔗 https://fudge.org/archive/wtf-035/#ma-funding-and-capital-flows
+
+<hr>
+
 ### What The Fudge for November 22, 2026: A Record IPO, Licensing, and Scale
 
 <audio controls style="width: 100%; margin-bottom: 15px;">
@@ -119,7 +144,7 @@ More: https://fudge.org/archive/wtf-030/
 
 <hr>
 
-### What The Fudge for October 18, 2026: AI in the Workplace, Security Paradoxes, Funding, and M&A
+### What The Fudge for October 18, 2026: AI in the Workplace, Security Paradoxes, Funding, and M&amp;A
 
 <audio controls style="width: 100%; margin-bottom: 15px;">
   <source src="https://fudge.org/assets/audio/ruR4YnwCo6c.mp3" type="audio/mpeg">
@@ -533,7 +558,7 @@ More: https://fudge.org/archive/wtf-005/
 
 <hr>
 
-### What The Fudge for April 5, 2026: AI Independence, Space Data Centers, & Outlook on the Moon
+### What The Fudge for April 5, 2026: AI Independence, Space Data Centers, &amp; Outlook on the Moon
 
 <audio controls style="width: 100%; margin-bottom: 15px;">
   <source src="https://fudge.org/assets/audio/sNqy3FhP0cw.mp3" type="audio/mpeg">
@@ -602,3 +627,4 @@ More: https://fudge.org/archive/wtf-002/
 What The Fudge for March 15, 2026 is a first time test of using python for assisting with creation of a visual compliment to recording an audio only podcast.
 
 More: https://fudge.org/archive/wtf-001/
+{% endraw %}
