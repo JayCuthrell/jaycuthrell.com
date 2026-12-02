@@ -27,11 +27,13 @@ title: "Subscribe to my weekly newsletter"
 ### Recent Newsletter Issues by Jay Cuthrell on [fudge.org](https://fudge.org), [hot.fudge.org](https://hot.fudge.org), and [cuthrell.consulting](https://cuthrell.consulting)
 
 {% raw %}
+ - 📝 [My Fediverse Digest for November 2026](https://fudge.org/archive/fediverse-digest-2026-11/) 2026 Nov 30
  - 📝 [WTF 35: Frontier Proofs, Agent Benchmarks, and Silicon Reallocation](https://fudge.org/archive/wtf-035/) 2026 Nov 29
  - 📝 [What The Fudge for November 22, 2026: A Record IPO, Licensing, and Scale](https://fudge.org/archive/wtf-034/) 2026 Nov 22
  - 📝 [What The Fudge for November 15, 2026: Leadership Transition, Debt Discipline, and Capital Flows](https://fudge.org/archive/wtf-033/) 2026 Nov 15
  - 📝 [What The Fudge for November 8, 2026: Elections and Electrons](https://fudge.org/archive/wtf-032/) 2026 Nov 08
  - 📝 [What The Fudge for November 1, 2026: $3T CAPEX Reckoning, Credit Tightrope, and Enterprise Flows](https://fudge.org/archive/wtf-031/) 2026 Nov 01
+ - 📝 [My Fediverse Digest for October 2026](https://fudge.org/archive/fediverse-digest-2026-10/) 2026 Oct 31
  - 📝 [What The Fudge for October 25, 2026: PHP2Shell, Capital, and Infrastructure Lock-In](https://fudge.org/archive/wtf-030/) 2026 Oct 25
  - 📝 [What The Fudge for October 18, 2026: AI in the Workplace, Security Paradoxes, Funding, and M&A](https://fudge.org/archive/wtf-029/) 2026 Oct 18
  - 📝 [What The Fudge for October 11, 2026: AI Outreach, Core Acquisitions, and Agent Liability](https://fudge.org/archive/wtf-028/) 2026 Oct 11
@@ -50,8 +52,6 @@ title: "Subscribe to my weekly newsletter"
  - 📝 [What The Fudge for July 12, 2026: On-Device AI, Memory Boom, and Big Tech Pivots](https://fudge.org/archive/wtf-018/) 2026 Jul 12
  - 📝 [What The Fudge for July 05, 2026: AI Infrastructure Oops, Token Rationing, and Digital-Only Mandates](https://fudge.org/archive/wtf-017/) 2026 Jul 05
  - 📝 [My Fediverse Digest for June 2026](https://fudge.org/archive/fediverse-digest-2026-06/) 2026 Jun 30
- - 📝 [What The Fudge for June 28, 2026: Cost Crunch, IPO Chill, and Agentic Future](https://fudge.org/archive/wtf-016/) 2026 Jun 28
- - 📝 [What The Fudge for June 21, 2026: Semiconductor Crunches, Export Playbooks, and AI Slop](https://fudge.org/archive/wtf-015/) 2026 Jun 21
  - 📝 [Jay Cuthrell joins NexusTek](https://cuthrell.consulting/blog/jay-cuthrell-joins-nexustek/) 2024 Nov 20
  - 📝 [Strategic Perspectives and 2025 Trends](https://cuthrell.consulting/blog/strategic-perspectives-and-2025-trends/) 2024 Oct 09
  - 📝 [AI Field Day 5 - Arista](https://cuthrell.consulting/blog/ai-field-day-5-arista/) 2024 Sep 27
@@ -71,7 +71,7 @@ title: "Subscribe to my weekly newsletter"
 
 
 
-Last auto generated Mon Nov 30 22:48:51 2026
+Last auto generated Tue Dec  1 22:45:54 2026
 
 This auto generated file is created by code based on examples from [@dylanroy](https://towardsdatascience.com/auto-updating-your-github-profile-with-python-cde87b638168) and [@eugeneyan](https://github.com/eugeneyan)
 
