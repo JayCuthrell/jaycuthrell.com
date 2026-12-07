@@ -8,6 +8,30 @@ author_profile: true
 ## Recent Episodes
 
 {% raw %}
+### WTF 036: Post-Quantum Cryptography, Data Center Deals, and Capital Flows
+
+<audio controls style="width: 100%; margin-bottom: 15px;">
+  <source src="https://fudge.org/assets/audio/BrZdWTU9FHs.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; height: auto; margin-bottom: 15px;">
+  <iframe src="https://www.youtube.com/embed/BrZdWTU9FHs" frameborder="0" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+</div>
+
+Episode Chapters & Referenced Links:
+
+00:00 - Post-Quantum Shifts and Frontier Security
+🔗 https://fudge.org/archive/wtf-036/#post-quantum-shifts-and-frontier-security
+
+06:37 - Field Report: Data Center Footprint and Silicon Supply
+🔗 https://fudge.org/archive/wtf-036/#field-report-data-center-footprint-and-silicon-supply
+
+10:15 - M&amp;A Funding, and Capital Flows
+🔗 https://fudge.org/archive/wtf-036/#ma-funding-and-capital-flows
+
+<hr>
+
 ### WTF 35: Frontier Proofs, Agent Benchmarks, and Silicon Reallocation
 
 <audio controls style="width: 100%; margin-bottom: 15px;">
