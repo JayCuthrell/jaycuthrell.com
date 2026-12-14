@@ -8,6 +8,30 @@ author_profile: true
 ## Recent Episodes
 
 {% raw %}
+### WTF 037: Persistent Agents, Financing Friction, and Capital Flows
+
+<audio controls style="width: 100%; margin-bottom: 15px;">
+  <source src="https://fudge.org/assets/audio/Rln3FZ7Fsh8.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; height: auto; margin-bottom: 15px;">
+  <iframe src="https://www.youtube.com/embed/Rln3FZ7Fsh8" frameborder="0" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+</div>
+
+Episode Chapters & Referenced Links:
+
+00:00 - Persistent Agents and the Open-Weight Shift
+🔗 https://fudge.org/archive/wtf-037/#persistent-agents-and-the-open-weight-shift
+
+04:26 - Field Report: Data Center Financing Friction and Grid Bottlenecks
+🔗 https://fudge.org/archive/wtf-037/#field-report-data-center-financing-friction-and-grid-bottlenecks
+
+09:02 - M&amp;A, Funding, and Capital Flows
+🔗 https://fudge.org/archive/wtf-037/#ma-funding-and-capital-flows
+
+<hr>
+
 ### WTF 036: Post-Quantum Cryptography, Data Center Deals, and Capital Flows
 
 <audio controls style="width: 100%; margin-bottom: 15px;">
